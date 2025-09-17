@@ -3,3 +3,29 @@
     margin: 0px;
     box-sizing: border-box;
 }
+header{
+    width: 100%;
+}
+header .container{
+    padding: 20px 100px;
+    display: flex;
+    justify-content: space-between;
+    background-color: grey;
+}
+header.container .logo h1{
+    font-size: 2.2rem;
+    color: white;
+}
+header .container a:hover{
+    color: orangered;
+}
+header .container ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    font-size: 1.5rem;
+}
+header .container a{
+    text-decoration: none;
+    color: white;
+}
